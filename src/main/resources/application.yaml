@@ -1,0 +1,8 @@
+audit:
+  # Укажи здесь целевой URL для отправки AuditDTO
+  url: "http://localhost:8081/audit"
+
+spring:
+  application:
+    name: post-project
+
